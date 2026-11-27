@@ -1,4 +1,4 @@
-!!!! w2i usually, immm supr awkward okkk
+w2i
 
 
 <picture>
